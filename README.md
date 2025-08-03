@@ -1,4 +1,4 @@
-# SQL Queries
+# SQL Queries New 
 
 ## 📌 Overview
 Kultra Mega Stores (KMS), headquartered in Lagos, specialises in office supplies and 
